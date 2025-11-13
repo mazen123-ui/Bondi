@@ -1,0 +1,203 @@
+* {
+  font-family: "Roboto", sans-serif;
+  text-transform: capitalize  ;
+}
+:root {
+  --main-color:#33d1cc;
+  --secound-color:#18283f;
+  --red-color: #ff3150;
+  --yellow-color:#ffc400;
+}
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--main-color);
+}
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 3px;
+  background-color: var(--main-color);
+}
+nav {
+  background-color: var(--secound-color);
+}
+.nav-link.active {
+  color: var(--main-color) !important;
+}
+.nav-link:active,
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--main-color) !important;
+}
+.navbar-toggler {
+  border-color:#fff  !important;
+}
+.navbar-toggler:focus {
+  box-shadow: none !important
+}
+.search {
+  font-size: 20px;
+  color: var(--main-color);
+  border-left: 1px solid var(--main-color);
+  padding-left: 25px;
+  padding-right: 20px;
+  cursor: pointer
+}
+.main-btn {
+  background-color: var(--red-color) !important;
+  padding: 0.4rem 1.5rem !important;
+  color: var(--yellow-color) !important;
+  text-transform: capitalize;
+  transition: .3s;
+}
+.main-btn:hover {
+  color: var(--main-color) !important;
+}
+.home {
+  background-color: var(--secound-color);
+  height: 100vh;
+}
+.home h1 {
+  font-size:55px;
+}
+.home p {
+  font-size:18px;
+}
+@media (max-width:768px) {
+  .home h1 {
+    font-size: 35px;
+  }
+  .home p {
+    font-size: 16px;
+  }
+}
+.icon {
+  color: var(--main-color);
+  font-size: 5rem;
+}
+#services .row .card-title {
+  color: var(--yellow-color);
+}
+.filter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+}
+.filter .active {
+  background-color: var(--red-color);
+  color: var(--yellow-color);
+  padding: .5rem 1.5rem;
+}
+.filter li {
+  cursor: pointer;
+}
+#portfolio,#team {
+  background-color: #33d1cc18;
+}
+#portfolio .card {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+#portfolio .card::after{
+  position: absolute;
+  content: attr(data-name);
+  width: 0%;
+  height: 100%;
+  background-color: #33d1ccb0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0;
+  font-weight: bold;
+  color: white;
+  font-size: 20px;
+  text-transform: capitalize;
+  opacity: 0;
+  transition: .5s;
+}
+#portfolio .card:hover::after {
+  width: 100%;
+  opacity: 1;
+}
+#team .card h4 {
+  background-color: var(--main-color);
+  color: white;
+  padding: 15px;
+}
+#separator-2 {
+  background-color: var(--secound-color);
+}
+#newsletter {
+  background-color: var(--yellow-color);
+}
+#newsletter input {
+  border-radius: 0 !important;
+  background-color: transparent;
+  border-bottom: 1px solid #fff !important;
+}
+#newsletter input:focus {
+  box-shadow: none !important;
+}
+#newsletter input::placeholder {
+  color: #fff !important;
+}
+#newsletter button {
+  background-color: var(--secound-color) !important;
+}
+#contact {
+  background-color: var(--secound-color);
+}
+#contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#contact ul li {
+  margin-bottom: 10px;
+}
+
+#contact ul li a {
+  display: block;
+  width: 100%;
+  transition: 0.3s;
+}
+
+#contact ul li a:hover {
+  transform: translateX(10px);
+  color: var(--main-color) !important;
+}
+
+/* ===== Social media icons ===== */
+#contact .media {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#contact .media li {
+  font-size: 22px;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#contact .media li:hover {
+  color: var(--main-color);
+  transform: translateY(-3px);
+}
